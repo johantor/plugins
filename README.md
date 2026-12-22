@@ -19,7 +19,7 @@ Site: <https://johantor.github.io/plugins/>
 |---|---|---|
 | `crew` | A `lead` agent plans the work and delegates each step to specialists, behind hook-enforced guardrails and one review gate. | [johantor/crew](https://github.com/johantor/crew) |
 | `board` | A local kanban board of every Claude Code session: what needs you, what is running, what you closed today. | [johantor/board](https://github.com/johantor/board) |
-| `brain` | Learns from every Claude Code session: records its friction locally, drafts lessons from your corrections, loads them into later sessions, and drafts an issue for a plugin whose agents keep needing one. | [johantor/brain](https://github.com/johantor/brain) |
+| `brain` | A second brain in a Markdown vault you read in Obsidian: a wiki from your sources, researchers that rank what is worth sharing, and the rules you state kept for every later session. | [johantor/brain](https://github.com/johantor/brain) |
 
 ## Updating and uninstalling
 

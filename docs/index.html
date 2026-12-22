@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>johantor — Claude Code plugins: crew, board and brain</title>
-<meta name="description" content="The johantor Claude Code plugin marketplace: crew, an agent team for Optimizely work, board, a local kanban board of every Claude Code session, and brain, which learns from every session.">
+<meta name="description" content="The johantor Claude Code plugin marketplace: crew, an agent team for Optimizely work, board, a local kanban board of every Claude Code session, and brain, a second brain kept in a Markdown vault.">
 <link rel="canonical" href="https://johantor.github.io/plugins/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="johantor — Claude Code plugins: crew, board and brain">
-<meta property="og:description" content="Three Claude Code plugins, one marketplace: crew ships the work, board shows every session, brain learns from them.">
+<meta property="og:description" content="Three Claude Code plugins, one marketplace: crew ships the work, board shows every session, brain keeps what you learn.">
 <meta property="og:url" content="https://johantor.github.io/plugins/">
 <meta property="og:image" content="https://johantor.github.io/crew/solo-vs-crew.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -36,7 +36,8 @@
     <h1>Work in Claude Code like a <em>team.</em></h1>
     <p class="lede">Three plugins, one marketplace. <strong>crew</strong> splits a feature into planned
       lanes behind one review gate. <strong>board</strong> shows every session on your machine, so
-      you see which one needs you. <strong>brain</strong> learns from every session.</p>
+      you see which one needs you. <strong>brain</strong> keeps what you learn in a vault you read
+      in Obsidian.</p>
 
     <div class="install" id="install">
 <pre id="cmd"><span class="p">$ </span>claude plugin marketplace add johantor/plugins
@@ -94,14 +95,14 @@
       </article>
       <article class="pick">
         <span class="brand">brain<i>.</i></span>
-        <p>Learns from every Claude Code session. It records what went wrong, drafts lessons from
-          your corrections, and loads them into later sessions. When a plugin's agents keep needing a
-          lesson, it drafts an issue for that plugin, sent only if you say so. On from install; one
-          command turns it off.</p>
+        <p>A second brain for Claude Code. It keeps a vault of Markdown you read in Obsidian: a wiki
+          Claude writes from what you clip and read, researchers that follow your topics and rank
+          what is worth a talk or a post, and the rules you state in a session, loaded into every
+          later one.</p>
         <ul class="checks">
-          <li><b>Signals, not output.</b> Prompts, failing calls, denials and interrupts. Tool output is never stored.</li>
-          <li><b>Scrubbed first.</b> Secrets, paths, hosts and project names go before anything is saved.</li>
-          <li><b>Local only.</b> One SQLite file in your home folder, readable by you alone.</li>
+          <li><b>Yours.</b> Plain files, local or in a git repository you choose. Uninstall brain and the vault stays.</li>
+          <li><b>No prompts stored.</b> A lesson comes only from a rule you state, scrubbed of secrets and paths.</li>
+          <li><b>Never posts.</b> Researchers draft when you ask. Sharing is yours.</li>
         </ul>
 <pre><span class="p">$ </span>claude plugin install brain@johantor</pre>
         <div class="cta">
